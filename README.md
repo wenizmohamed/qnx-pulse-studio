@@ -7,6 +7,12 @@
 [![QNX Neutrino](https://img.shields.io/badge/QNX_Neutrino-8.0_SDP-10B981.svg)](./target-qnx8)
 [![Node.js](https://img.shields.io/badge/Host_CLI-Zero_Dependency_ESM-F59E0B.svg)](./cli/qnx-pulse.mjs)
 
+- **Live Trace Workbench:** https://qnx-pulse-studio.vercel.app/
+- **7-Step QNX 8.0 Interactive Codelab:** https://qnx-pulse-studio.vercel.app/codelab.html
+- **1080p Demo Walkthrough (~2 min):** https://youtu.be/n_3bhv7eUaU
+- **Source Repository (MIT):** https://github.com/wenizmohamed/qnx-pulse-studio
+- **QNX Platform / Target / Toolchain:** QNX Neutrino RTOS 8.0 (QNX SDP 8.0 / `procnto-smp-instr`), x86_64 QEMU & Raspberry Pi 4 (`aarch64`), `qcc -Vgcc_ntox86_64`, `mkifs`, and CMake (`target-qnx8/qnx8-toolchain.cmake`)
+
 ![QNX Pulse Studio Overview](./assets/thumbnail.png)
 
 ## Why QNX Pulse Studio Exists
